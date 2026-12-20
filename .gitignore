@@ -1,1 +1,8 @@
 .DS_Store
+
+# added in the December 2026 tidy-up: Mac and editor clutter
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.idea/
